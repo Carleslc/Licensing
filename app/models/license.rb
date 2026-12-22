@@ -21,7 +21,7 @@ class License < ApplicationRecord
   end
 
   def as_json(options = nil)
-    super(options.reverse_merge(except: [:id, :license_id, :created_at, :updated_at, :product_id]))
+    super((options || {}).reverse_merge(except: [:id, :license_id, :created_at, :updated_at, :product_id]))
       .merge(product: product.name)
       .reject { |_, v| v.nil? }
   end
