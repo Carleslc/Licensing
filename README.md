@@ -4,6 +4,8 @@ _Simple Rails App to add Licenses to your projects._
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/carleslc)
 
+Requires Ruby 3.2 or later and MySQL. In production, set `SECRET_KEY_BASE` and `LICENSING_DATABASE_PASSWORD`.
+
 Manage licenses:
 
 1. Access to Database with `rails console`
